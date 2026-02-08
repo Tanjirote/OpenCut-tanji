@@ -19,6 +19,16 @@ export interface MediaElement extends BaseTimelineElement {
   type: "media";
   mediaId: string;
   muted?: boolean;
+  effects?: {
+    sharpen: number;
+    blur: number;
+    size: number;
+    speed: number;
+    strength: number;
+    twist: number;
+    feather: number;
+    roundness: number;
+  };
 }
 
 // Text element with embedded text data
